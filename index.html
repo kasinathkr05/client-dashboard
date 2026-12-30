@@ -3,18 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Client Content Dashboard</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Daybook · client content dashboard</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/theme.css">
 </head>
 <body>
-  <header>
-    <h1>Client Content Dashboard</h1>
-    <p>Content, deadlines and payments in one place.</p>
-  </header>
-  <main>
-    <section aria-labelledby="clients-title">
-      <h2 id="clients-title">Clients</h2>
-      <p>No clients yet.</p>
+  <aside class="rail">
+    <header>
+      <h1>Daybook</h1>
+      <p>Content, deadlines and payments.</p>
+    </header>
+    <nav id="tabs" aria-label="Sections"></nav>
+    <div id="tools"></div>
+  </aside>
+  <main id="view">
+    <section>
+      <div class="head"><h2>Clients</h2></div>
+      <p class="empty">No clients yet.</p>
     </section>
   </main>
 </body>
