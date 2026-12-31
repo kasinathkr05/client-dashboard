@@ -10,7 +10,7 @@ Built with plain HTML, CSS and JavaScript. No server: data stays in the browser.
 
 - [x] Project outline and base page
 - [x] Design system with light and dark themes
-- [ ] Theme switch button
+- [x] Theme switch button
 - [ ] Date, money and page helpers
 - [ ] Data saved in the browser
 - [ ] Tab navigation
